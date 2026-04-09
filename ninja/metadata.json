@@ -1,0 +1,113 @@
+{
+  "character": {
+    "id": "2070d425-0dd1-4a88-81f7-4943188deafd",
+    "name": "ninja with black suit and wearing mask, and carrying a sword",
+    "prompt": "ninja with black suit and wearing mask, and carrying a sword",
+    "size": {
+      "width": 92,
+      "height": 92
+    },
+    "template_id": "mannequin",
+    "directions": 8,
+    "view": "low top-down",
+    "created_at": "2026-04-08T15:19:57.734019+00:00"
+  },
+  "frames": {
+    "rotations": {
+      "south": "rotations/south.png",
+      "south-east": "rotations/south-east.png",
+      "east": "rotations/east.png",
+      "north-east": "rotations/north-east.png",
+      "north": "rotations/north.png",
+      "north-west": "rotations/north-west.png",
+      "west": "rotations/west.png",
+      "south-west": "rotations/south-west.png"
+    },
+    "animations": {
+      "Running-1da7b348": {
+        "north-west": [
+          "animations/Running-1da7b348/north-west/frame_000.png",
+          "animations/Running-1da7b348/north-west/frame_001.png",
+          "animations/Running-1da7b348/north-west/frame_002.png",
+          "animations/Running-1da7b348/north-west/frame_003.png",
+          "animations/Running-1da7b348/north-west/frame_004.png",
+          "animations/Running-1da7b348/north-west/frame_005.png",
+          "animations/Running-1da7b348/north-west/frame_006.png",
+          "animations/Running-1da7b348/north-west/frame_007.png"
+        ],
+        "north": [
+          "animations/Running-1da7b348/north/frame_000.png",
+          "animations/Running-1da7b348/north/frame_001.png",
+          "animations/Running-1da7b348/north/frame_002.png",
+          "animations/Running-1da7b348/north/frame_003.png",
+          "animations/Running-1da7b348/north/frame_004.png",
+          "animations/Running-1da7b348/north/frame_005.png",
+          "animations/Running-1da7b348/north/frame_006.png",
+          "animations/Running-1da7b348/north/frame_007.png"
+        ],
+        "south": [
+          "animations/Running-1da7b348/south/frame_000.png",
+          "animations/Running-1da7b348/south/frame_001.png",
+          "animations/Running-1da7b348/south/frame_002.png",
+          "animations/Running-1da7b348/south/frame_003.png",
+          "animations/Running-1da7b348/south/frame_004.png",
+          "animations/Running-1da7b348/south/frame_005.png",
+          "animations/Running-1da7b348/south/frame_006.png",
+          "animations/Running-1da7b348/south/frame_007.png"
+        ],
+        "north-east": [
+          "animations/Running-1da7b348/north-east/frame_000.png",
+          "animations/Running-1da7b348/north-east/frame_001.png",
+          "animations/Running-1da7b348/north-east/frame_002.png",
+          "animations/Running-1da7b348/north-east/frame_003.png",
+          "animations/Running-1da7b348/north-east/frame_004.png",
+          "animations/Running-1da7b348/north-east/frame_005.png",
+          "animations/Running-1da7b348/north-east/frame_006.png",
+          "animations/Running-1da7b348/north-east/frame_007.png"
+        ],
+        "east": [
+          "animations/Running-1da7b348/east/frame_000.png",
+          "animations/Running-1da7b348/east/frame_001.png",
+          "animations/Running-1da7b348/east/frame_002.png",
+          "animations/Running-1da7b348/east/frame_003.png",
+          "animations/Running-1da7b348/east/frame_004.png",
+          "animations/Running-1da7b348/east/frame_005.png",
+          "animations/Running-1da7b348/east/frame_006.png",
+          "animations/Running-1da7b348/east/frame_007.png"
+        ],
+        "south-east": [
+          "animations/Running-1da7b348/south-east/frame_000.png",
+          "animations/Running-1da7b348/south-east/frame_001.png",
+          "animations/Running-1da7b348/south-east/frame_002.png",
+          "animations/Running-1da7b348/south-east/frame_003.png",
+          "animations/Running-1da7b348/south-east/frame_004.png",
+          "animations/Running-1da7b348/south-east/frame_005.png",
+          "animations/Running-1da7b348/south-east/frame_006.png",
+          "animations/Running-1da7b348/south-east/frame_007.png"
+        ],
+        "west": [
+          "animations/Running-1da7b348/west/frame_000.png",
+          "animations/Running-1da7b348/west/frame_001.png",
+          "animations/Running-1da7b348/west/frame_002.png",
+          "animations/Running-1da7b348/west/frame_003.png",
+          "animations/Running-1da7b348/west/frame_004.png",
+          "animations/Running-1da7b348/west/frame_005.png",
+          "animations/Running-1da7b348/west/frame_006.png",
+          "animations/Running-1da7b348/west/frame_007.png"
+        ],
+        "south-west": [
+          "animations/Running-1da7b348/south-west/frame_000.png",
+          "animations/Running-1da7b348/south-west/frame_001.png",
+          "animations/Running-1da7b348/south-west/frame_002.png",
+          "animations/Running-1da7b348/south-west/frame_003.png",
+          "animations/Running-1da7b348/south-west/frame_004.png",
+          "animations/Running-1da7b348/south-west/frame_005.png",
+          "animations/Running-1da7b348/south-west/frame_006.png",
+          "animations/Running-1da7b348/south-west/frame_007.png"
+        ]
+      }
+    }
+  },
+  "export_version": "2.0",
+  "export_date": "2026-04-08T15:32:07.554849"
+}
